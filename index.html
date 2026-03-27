@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pragati Bhangale | Web3 Developer & Data Scientist</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cursor glow -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Particle canvas -->
+    <canvas id="particles"></canvas>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <a href="#" class="nav-logo">
+            <span class="logo-bracket">&lt;</span>PB<span class="logo-bracket"> /&gt;</span>
+        </a>
+        <div class="nav-links">
+            <a href="#about" class="nav-link">About</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </div>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#skills" class="mobile-link">Skills</a>
+        <a href="#projects" class="mobile-link">Projects</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-tag reveal">
+                <span class="tag-dot"></span>
+                Available for opportunities
+            </div>
+            <h1 class="hero-title reveal">
+                <span class="line">Hi, I'm</span>
+                <span class="line name-line">
+                    <span class="gradient-text">Pragati</span>
+                    <span class="gradient-text">Bhangale</span>
+                </span>
+            </h1>
+            <div class="hero-typewriter reveal">
+                <span class="typewriter-prefix">I build </span>
+                <span class="typewriter-text" id="typewriter"></span>
+                <span class="typewriter-cursor">|</span>
+            </div>
+            <p class="hero-description reveal">
+                Data Science student at IIT Madras crafting the future of decentralized technology.
+                Passionate about Web3, automation systems, and blockchain innovation.
+            </p>
+            <div class="hero-cta reveal">
+                <a href="#projects" class="btn btn-primary">
+                    <span>View My Work</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+                </a>
+                <a href="#contact" class="btn btn-outline">
+                    <span>Get in Touch</span>
+                </a>
+            </div>
+            <div class="hero-stats reveal">
+                <div class="stat">
+                    <span class="stat-number" data-count="4">0</span>
+                    <span class="stat-label">Projects Built</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-count="3">0</span>
+                    <span class="stat-label">Web3 DApps</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">IIT-M</span>
+                    <span class="stat-label">BS in Data Science</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="orbit-container">
+                <div class="orbit orbit-1">
+                    <div class="orbit-dot"></div>
+                </div>
+                <div class="orbit orbit-2">
+                    <div class="orbit-dot"></div>
+                </div>
+                <div class="orbit orbit-3">
+                    <div class="orbit-dot"></div>
+                </div>
+                <div class="orbit-center">
+                    <span class="orbit-icon">&#x26D3;</span>
+                </div>
+            </div>
+        </div>
+        <a href="#about" class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">01 // About</span>
+                <h2 class="section-title">Building the <span class="gradient-text">Decentralized</span> Future</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <p class="about-lead">
+                        I'm a Data Science student at <strong>IIT Madras</strong> with a deep passion for
+                        Web3, automation systems, and blockchain-based applications.
+                    </p>
+                    <p>
+                        I enjoy building user-centric and secure solutions that simplify complex workflows
+                        and real-world financial systems. My journey spans from crafting DeFi platforms to
+                        building contactless payment systems.
+                    </p>
+                    <p>
+                        Currently pursuing my <strong>Bachelor of Science in Data Science</strong>
+                        (Expected Graduation: December 2028), I'm constantly exploring the intersection
+                        of data, blockchain, and modern web technologies.
+                    </p>
+                    <div class="about-highlight">
+                        <div class="highlight-icon">&#x1F3AF;</div>
+                        <div>
+                            <strong>Career Goal:</strong> To grow as a software and blockchain developer
+                            while building impactful, decentralized solutions.
+                        </div>
+                    </div>
+                </div>
+                <div class="about-card reveal">
+                    <div class="terminal">
+                        <div class="terminal-header">
+                            <div class="terminal-dots">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <span class="terminal-title">pragati.config.js</span>
+                        </div>
+                        <div class="terminal-body">
+                            <pre><code><span class="code-keyword">const</span> <span class="code-var">pragati</span> = {
+  <span class="code-key">name</span>: <span class="code-string">"Pragati Bhangale"</span>,
+  <span class="code-key">location</span>: <span class="code-string">"Pune, India"</span>,
+  <span class="code-key">education</span>: <span class="code-string">"IIT Madras"</span>,
+  <span class="code-key">degree</span>: <span class="code-string">"BS Data Science"</span>,
+  <span class="code-key">interests</span>: [
+    <span class="code-string">"Web3"</span>,
+    <span class="code-string">"Blockchain"</span>,
+    <span class="code-string">"DeFi"</span>,
+    <span class="code-string">"Automation"</span>
+  ],
+  <span class="code-key">currently</span>: <span class="code-string">"Building cool stuff"</span>,
+  <span class="code-key">fun</span>: <span class="code-string">"0xStarfury"</span>
+};</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">02 // Skills</span>
+                <h2 class="section-title">My <span class="gradient-text">Tech Stack</span></h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card reveal" data-tilt>
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+                    </div>
+                    <h3>Frontend</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Next.js</span>
+                        <span class="skill-tag">React.js</span>
+                        <span class="skill-tag">HTML</span>
+                        <span class="skill-tag">CSS</span>
+                    </div>
+                </div>
+                <div class="skill-card reveal" data-tilt>
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                    </div>
+                    <h3>Blockchain</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Smart Contracts</span>
+                        <span class="skill-tag">DApps</span>
+                        <span class="skill-tag">DeFi</span>
+                    </div>
+                </div>
+                <div class="skill-card reveal" data-tilt>
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h3>Security</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">NFC Payments</span>
+                        <span class="skill-tag">Access Control</span>
+                        <span class="skill-tag">Authentication</span>
+                    </div>
+                </div>
+                <div class="skill-card reveal" data-tilt>
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M12 1v6M12 17v6M4.22 4.22l4.24 4.24M15.54 15.54l4.24 4.24M1 12h6M17 12h6M4.22 19.78l4.24-4.24M15.54 8.46l4.24-4.24"/></svg>
+                    </div>
+                    <h3>Systems</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Automation</span>
+                        <span class="skill-tag">System Design</span>
+                        <span class="skill-tag">Data Science</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">03 // Projects</span>
+                <h2 class="section-title">Featured <span class="gradient-text">Work</span></h2>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card reveal">
+                    <div class="project-number">01</div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">DeFi</span>
+                            <span class="project-tag">Blockchain</span>
+                            <span class="project-tag">Automation</span>
+                        </div>
+                        <h3 class="project-title">Epochi</h3>
+                        <p class="project-subtitle">DeFi Automation Platform</p>
+                        <p class="project-desc">
+                            Calendar-based DeFi automation platform allowing users to schedule
+                            blockchain transactions easily. Simplifying complex DeFi workflows
+                            into intuitive time-based actions.
+                        </p>
+                        <div class="project-links">
+                            <a href="https://github.com/starfury9" target="_blank" class="project-link">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                                <span>GitHub</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-visual">
+                        <div class="project-mockup">
+                            <div class="mockup-header">
+                                <div class="mockup-dots"><span></span><span></span><span></span></div>
+                            </div>
+                            <div class="mockup-body">
+                                <div class="mockup-calendar">
+                                    <div class="cal-row"><span class="cal-active"></span><span></span><span></span><span class="cal-active"></span><span></span></div>
+                                    <div class="cal-row"><span></span><span class="cal-active"></span><span></span><span></span><span class="cal-active"></span></div>
+                                    <div class="cal-row"><span></span><span></span><span class="cal-highlight"></span><span></span><span></span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card reveal">
+                    <div class="project-number">02</div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">NFC</span>
+                            <span class="project-tag">Payments</span>
+                            <span class="project-tag">Security</span>
+                        </div>
+                        <h3 class="project-title">NFC Tap-and-Pay</h3>
+                        <p class="project-subtitle">Contactless Payment System</p>
+                        <p class="project-desc">
+                            Contactless NFC-based secure payment system for fast and seamless
+                            transactions. Built with a focus on security and user-centric
+                            technology solutions.
+                        </p>
+                        <div class="project-links">
+                            <a href="https://github.com/starfury9" target="_blank" class="project-link">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                                <span>GitHub</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-visual">
+                        <div class="project-mockup">
+                            <div class="mockup-header">
+                                <div class="mockup-dots"><span></span><span></span><span></span></div>
+                            </div>
+                            <div class="mockup-body">
+                                <div class="mockup-nfc">
+                                    <div class="nfc-wave wave-1"></div>
+                                    <div class="nfc-wave wave-2"></div>
+                                    <div class="nfc-wave wave-3"></div>
+                                    <div class="nfc-center"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card reveal">
+                    <div class="project-number">03</div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Web3</span>
+                            <span class="project-tag">Smart Contracts</span>
+                            <span class="project-tag">Auth</span>
+                        </div>
+                        <h3 class="project-title">ProtoX</h3>
+                        <p class="project-subtitle">Decentralized Access Control Protocol</p>
+                        <p class="project-desc">
+                            Blockchain-based decentralized authentication and access control
+                            system using smart contracts. Redefining how we think about
+                            identity and permissions on the web.
+                        </p>
+                        <div class="project-links">
+                            <a href="https://github.com/starfury9" target="_blank" class="project-link">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                                <span>GitHub</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-visual">
+                        <div class="project-mockup">
+                            <div class="mockup-header">
+                                <div class="mockup-dots"><span></span><span></span><span></span></div>
+                            </div>
+                            <div class="mockup-body">
+                                <div class="mockup-shield">
+                                    <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="var(--accent)" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card reveal">
+                    <div class="project-number">04</div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Web3</span>
+                            <span class="project-tag">DeFi</span>
+                            <span class="project-tag">Finance</span>
+                        </div>
+                        <h3 class="project-title">AccessFi</h3>
+                        <p class="project-subtitle">Decentralized Financial Access Platform</p>
+                        <p class="project-desc">
+                            Web3-based platform providing secure and permissionless access to
+                            financial services. Breaking barriers in financial inclusion through
+                            decentralized technology.
+                        </p>
+                        <div class="project-links">
+                            <a href="https://github.com/starfury9" target="_blank" class="project-link">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                                <span>GitHub</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-visual">
+                        <div class="project-mockup">
+                            <div class="mockup-header">
+                                <div class="mockup-dots"><span></span><span></span><span></span></div>
+                            </div>
+                            <div class="mockup-body">
+                                <div class="mockup-bars">
+                                    <div class="bar" style="--h: 40%"></div>
+                                    <div class="bar" style="--h: 65%"></div>
+                                    <div class="bar" style="--h: 85%"></div>
+                                    <div class="bar" style="--h: 55%"></div>
+                                    <div class="bar" style="--h: 95%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">04 // Contact</span>
+                <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+            </div>
+            <div class="contact-content reveal">
+                <p class="contact-text">
+                    I'm always open to discussing new projects, collaborations,
+                    or opportunities in the Web3 space.
+                </p>
+                <a href="mailto:bhangalepragati9805@gmail.com" class="contact-email">
+                    bhangalepragati9805@gmail.com
+                </a>
+                <div class="social-links">
+                    <a href="https://github.com/starfury9" target="_blank" class="social-link" aria-label="GitHub">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/pragati-bhangale-20050a29b" target="_blank" class="social-link" aria-label="LinkedIn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                    </a>
+                    <a href="https://x.com/0xStarfury" target="_blank" class="social-link" aria-label="X (Twitter)">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>Designed & Built by <span class="gradient-text">Pragati Bhangale</span></p>
+            <p class="footer-sub">&copy; 2026 // All rights reserved</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
