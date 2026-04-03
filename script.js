@@ -10,6 +10,8 @@ const ctx = canvas.getContext('2d');
 let particles = [];
 let mouse = { x: 0, y: 0 };
 
+const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
 function resizeCanvas() {
     canvas.width = window.innerWidth;
     canvas.height = window.innerHeight;
@@ -48,10 +50,26 @@ class Particle {
     }
 }
 
-// Create particles
-for (let i = 0; i < 80; i++) {
-    particles.push(new Particle());
+function particleCountForViewport() {
+    const w = window.innerWidth;
+    if (w < 480) return 28;
+    if (w < 768) return 45;
+    return 80;
 }
+
+function rebuildParticles() {
+    particles = [];
+    const n = prefersReducedMotion.matches ? 0 : particleCountForViewport();
+    for (let i = 0; i < n; i++) {
+        particles.push(new Particle());
+    }
+}
+
+rebuildParticles();
+window.addEventListener('resize', () => {
+    rebuildParticles();
+});
+prefersReducedMotion.addEventListener('change', rebuildParticles);
 
 function drawConnections() {
     for (let i = 0; i < particles.length; i++) {
@@ -74,6 +92,10 @@ function drawConnections() {
 
 function animateParticles() {
     ctx.clearRect(0, 0, canvas.width, canvas.height);
+    if (particles.length === 0) {
+        requestAnimationFrame(animateParticles);
+        return;
+    }
     particles.forEach(p => {
         p.update();
         p.draw();
@@ -92,9 +114,14 @@ const cursorGlow = document.getElementById('cursorGlow');
 document.addEventListener('mousemove', (e) => {
     mouse.x = e.clientX;
     mouse.y = e.clientY;
+    if (prefersReducedMotion.matches) return;
     cursorGlow.style.left = e.clientX + 'px';
     cursorGlow.style.top = e.clientY + 'px';
 });
+
+if (prefersReducedMotion.matches) {
+    cursorGlow.style.opacity = '0';
+}
 
 // ==========================================
 // TYPEWRITER EFFECT
@@ -188,15 +215,23 @@ window.addEventListener('scroll', () => {
 const navToggle = document.getElementById('navToggle');
 const mobileMenu = document.getElementById('mobileMenu');
 
+function setMobileMenuOpen(open) {
+    mobileMenu.classList.toggle('active', open);
+    navToggle.classList.toggle('active', open);
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    document.body.style.overflow = open ? 'hidden' : '';
+}
+
+navToggle.setAttribute('aria-expanded', 'false');
+navToggle.setAttribute('aria-controls', 'mobileMenu');
+
 navToggle.addEventListener('click', () => {
-    mobileMenu.classList.toggle('active');
-    navToggle.classList.toggle('active');
+    setMobileMenuOpen(!mobileMenu.classList.contains('active'));
 });
 
 document.querySelectorAll('.mobile-link').forEach(link => {
     link.addEventListener('click', () => {
-        mobileMenu.classList.remove('active');
-        navToggle.classList.remove('active');
+        setMobileMenuOpen(false);
     });
 });
 
