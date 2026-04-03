@@ -40,6 +40,38 @@ body {
     line-height: 1.7;
 }
 
+/* Skip link */
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 1rem;
+    z-index: 1000;
+    padding: 0.6rem 1rem;
+    background: var(--bg-2);
+    border: 1px solid var(--accent);
+    border-radius: 8px;
+    color: var(--text);
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: top 0.2s;
+}
+
+.skip-link:focus {
+    top: 1rem;
+    outline: 2px solid var(--accent-2);
+    outline-offset: 2px;
+}
+
+:focus-visible {
+    outline: 2px solid var(--accent-2);
+    outline-offset: 2px;
+}
+
+button:focus-visible {
+    outline-offset: 4px;
+}
+
 ::selection {
     background: var(--accent);
     color: white;
@@ -150,6 +182,14 @@ body {
     width: 100%;
 }
 
+.nav-repo {
+    color: var(--accent-2) !important;
+}
+
+.nav-repo::after {
+    background: linear-gradient(135deg, var(--accent-2), var(--accent));
+}
+
 .nav-toggle {
     display: none;
     flex-direction: column;
@@ -165,6 +205,18 @@ body {
     height: 2px;
     background: var(--text);
     transition: all 0.3s;
+}
+
+.nav-toggle.active span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+}
+
+.nav-toggle.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.nav-toggle.active span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
 }
 
 .mobile-menu {
@@ -795,6 +847,44 @@ body {
     color: var(--accent);
 }
 
+.project-link-live {
+    color: var(--accent-2);
+}
+
+.project-link-live:hover {
+    color: var(--text);
+}
+
+.project-card-featured {
+    border-color: rgba(6, 182, 212, 0.25);
+    background: linear-gradient(135deg, rgba(6, 182, 212, 0.04), rgba(139, 92, 246, 0.04));
+}
+
+.mockup-body-portfolio {
+    padding: 1.5rem 1.25rem;
+    min-height: 120px;
+    align-items: stretch;
+}
+
+.mockup-code-lines {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+}
+
+.mockup-code-lines .code-line {
+    display: block;
+    height: 8px;
+    border-radius: 4px;
+    background: linear-gradient(90deg, rgba(139, 92, 246, 0.35), rgba(6, 182, 212, 0.25));
+    width: 100%;
+}
+
+.mockup-code-lines .code-line-short {
+    width: 72%;
+}
+
 /* Project Mockups */
 .project-visual {
     display: flex;
@@ -1010,6 +1100,24 @@ body {
 .footer p {
     color: var(--text-dim);
     font-size: 0.9rem;
+}
+
+.footer-repo {
+    margin: 0.75rem 0 0;
+}
+
+.footer-repo-link {
+    color: var(--accent-2);
+    text-decoration: none;
+    font-size: 0.88rem;
+    font-weight: 500;
+    border-bottom: 1px solid transparent;
+    transition: color 0.2s, border-color 0.2s;
+}
+
+.footer-repo-link:hover {
+    color: var(--accent);
+    border-bottom-color: rgba(139, 92, 246, 0.5);
 }
 
 .footer-sub {
