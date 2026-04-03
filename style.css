@@ -1140,6 +1140,33 @@ button:focus-visible {
     transform: translateY(0);
 }
 
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+    .reveal.active {
+        transform: none;
+    }
+
+    .orbit-1,
+    .orbit-2,
+    .orbit-3,
+    .nfc-wave,
+    .mockup-shield,
+    .scroll-line,
+    .tag-dot,
+    .typewriter-cursor {
+        animation: none !important;
+    }
+}
+
 /* ==========================================
    RESPONSIVE DESIGN
    ========================================== */
