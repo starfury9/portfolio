@@ -17,6 +17,7 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <a href="#main" class="skip-link">Skip to content</a>
     <!-- Cursor glow -->
     <div class="cursor-glow" id="cursorGlow"></div>
 
@@ -33,6 +34,7 @@
             <a href="#skills" class="nav-link">Skills</a>
             <a href="#projects" class="nav-link">Projects</a>
             <a href="#contact" class="nav-link">Contact</a>
+            <a href="https://github.com/starfury9/portfolio" class="nav-link nav-repo" target="_blank" rel="noopener noreferrer">Source</a>
         </div>
         <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
             <span></span><span></span><span></span>
@@ -45,8 +47,10 @@
         <a href="#skills" class="mobile-link">Skills</a>
         <a href="#projects" class="mobile-link">Projects</a>
         <a href="#contact" class="mobile-link">Contact</a>
+        <a href="https://github.com/starfury9/portfolio" class="mobile-link mobile-link-repo" target="_blank" rel="noopener noreferrer">GitHub — Source</a>
     </div>
 
+    <main id="main">
     <!-- Hero Section -->
     <section class="hero" id="hero">
         <div class="hero-content">
@@ -433,11 +437,15 @@
             </div>
         </div>
     </section>
+    </main>
 
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
             <p>Designed & Built by <span class="gradient-text">Pragati Bhangale</span></p>
+            <p class="footer-repo">
+                <a href="https://github.com/starfury9/portfolio" target="_blank" rel="noopener noreferrer" class="footer-repo-link">View site source on GitHub</a>
+            </p>
             <p class="footer-sub">&copy; 2026 // All rights reserved</p>
         </div>
     </footer>
