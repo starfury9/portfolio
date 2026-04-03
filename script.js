@@ -235,6 +235,12 @@ document.querySelectorAll('.mobile-link').forEach(link => {
     });
 });
 
+document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && mobileMenu.classList.contains('active')) {
+        setMobileMenuOpen(false);
+    }
+});
+
 // ==========================================
 // SMOOTH SCROLL
 // ==========================================
